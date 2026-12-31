@@ -1,0 +1,31 @@
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+SCENE 24 meshes 23 materials
+BOUNDS [(-32.00751876831055, 32.693233489990234), (-58.011268615722656, 64.99618530273438), (-7.493769645690918, 26.521446228027344)]
+OBJECT rocas 10402 [5.48, 74.79, 1.03] ['Material.023']
+OBJECT des1.001 4184 [10.95, 82.52, 3.18] ['Material.019']
+OBJECT cuerda 3872 [7.14, 1.71, 26.91] ['Material.013']
+OBJECT Material 2830 [16.77, 5.74, 0.19] ['Material.024']
+OBJECT des2 1673 [10.61, 82.52, 5.05] ['Material.020']
+OBJECT buda1 1245 [0.49, 0.12, 0.09] ['Material.030', 'Material.031']
+OBJECT terrenoprincipal 1232 [13.61, 2.55, 0.05] ['Material.006']
+OBJECT Madera 1170 [6.73, 0.73, 0.11] ['Material.018']
+OBJECT terrenoprin2 888 [9.23, 2.07, 0.12] ['Material.025']
+OBJECT des-up 855 [7.18, 10.28, 0.55] ['Material.021']
+OBJECT Puente 673 [6.77, 0.75, 0.4] ['Material.016']
+OBJECT terrain 644 [64.7, 9.96, 0.21] ['Material.007']
+OBJECT TO1 611 [6.79, 0.75, 0.31] ['Material.015']
+OBJECT des1b 407 [5.42, 114.22, 7.4] ['Material.032']
+OBJECT terreno2b 329 [58.6, 82.52, 0.95] ['Material.010']
+OBJECT Aretes 208 [6.41, 1.72, 0.02] ['Material.014']
+OBJECT camino 156 [20.81, 4.38, 0.0] ['Material.009']
+OBJECT TO2 67 [0.02, 0.02, 0.1] ['Material.017']
+OBJECT Material.002 56 [5.23, 3.53, 1.48] ['Material.003']
+OBJECT Material.011 56 [5.25, 3.57, 1.48] ['Material.003']
+OBJECT water 51 [18.17, 123.01, 0.0] ['Material.022']
+OBJECT Material.004 34 [10.93, 4.72, 3.47] ['Material.004']
+OBJECT Material.012 34 [10.97, 4.72, 3.47] ['Material.004']
+OBJECT terrenoprincipal.001 26 [6.75, 0.78, 0.0] ['terrenoprincipal.001']
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

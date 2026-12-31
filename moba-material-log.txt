@@ -1,0 +1,86 @@
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+MAT Material.003 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr001.png'), ('TEX_IMAGE', 'ntxr001.png.004')]
+C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\inspect_moba_materials.py:6: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  nodes=[(n.type,n.image.name if n.type=='TEX_IMAGE' and n.image else '') for n in m.node_tree.nodes] if m.use_nodes else []
+MAT Material.004 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr024.png'), ('TEX_IMAGE', 'ntxr024.png.006')]
+MAT Material.006 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', '223344111.png.001')]
+MAT Material.007 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr024.png'), ('TEX_IMAGE', 'ntxr024.png.005')]
+MAT Material.009 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'awsdertyyyyyy.png'), ('TEX_IMAGE', 'awsdertyyyyyy.png.002')]
+MAT Material.010 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr024.png'), ('TEX_IMAGE', 'ntxr024.png.004')]
+MAT Material.013 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr047.png.002'), ('TEX_IMAGE', 'ntxr047.png.003')]
+MAT Material.014 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr042.png.002'), ('TEX_IMAGE', 'ntxr042.png.004')]
+MAT Material.015 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr043.png.002'), ('TEX_IMAGE', 'ntxr043.png.004')]
+MAT Material.016 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr042.png.002'), ('TEX_IMAGE', 'ntxr042.png.005')]
+MAT Material.017 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr043.png.002'), ('TEX_IMAGE', 'ntxr043.png.005')]
+MAT Material.018 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr028.png.002'), ('TEX_IMAGE', 'ntxr028.png.003')]
+MAT Material.019 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr001.png'), ('TEX_IMAGE', 'ntxr001.png.003')]
+MAT Material.020 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr000.png'), ('TEX_IMAGE', 'ntxr000.png.003')]
+MAT Material.021 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr001b.png'), ('TEX_IMAGE', 'ntxr001b.png.002')]
+MAT Material.022 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'water.png')]
+MAT Material.023 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr062.png'), ('TEX_IMAGE', 'ntxr062.png.002')]
+MAT Material.024 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr045.png'), ('TEX_IMAGE', 'ntxr045.png.002')]
+MAT Material.025 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr020b.png'), ('TEX_IMAGE', 'ntxr020b.png.002')]
+MAT Material.030 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr008.png'), ('TEX_IMAGE', 'ntxr008.png.002')]
+MAT Material.031 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr007.png'), ('TEX_IMAGE', 'ntxr007.png.002')]
+MAT Material.032 (0.8, 0.8, 0.8, 1.0) [('TEX_IMAGE', 'ntxr000.png'), ('TEX_IMAGE', 'ntxr000.png.004')]
+MAT terrenoprincipal.001 (1.0, 1.0, 1.0, 1.0) [('TEX_IMAGE', '223344111.png.001')]
+IMAGE 223344111.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\223344111.png (6144, 4097)
+IMAGE awsdertyyyyyy.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\awsdertyyyyyy.png (6144, 4097)
+IMAGE awsdertyyyyyy.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\awsdertyyyyyy.png (6144, 4097)
+IMAGE awsdertyyyyyy.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\awsdertyyyyyy.png (6144, 4097)
+IMAGE ntxr000.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr000.png (1024, 1024)
+IMAGE ntxr000.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr000.png (1024, 1024)
+IMAGE ntxr000.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr000.png (1024, 1024)
+IMAGE ntxr000.png.003 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr000.png (1024, 1024)
+IMAGE ntxr000.png.004 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr000.png (1024, 1024)
+IMAGE ntxr001.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr001.png (2048, 2048)
+IMAGE ntxr001.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr001.png (2048, 2048)
+IMAGE ntxr001.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr001.png (2048, 2048)
+IMAGE ntxr001.png.003 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr001.png (2048, 2048)
+IMAGE ntxr001.png.004 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr001.png (2048, 2048)
+IMAGE ntxr001b.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr001b.png (2048, 2048)
+IMAGE ntxr001b.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr001b.png (2048, 2048)
+IMAGE ntxr001b.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr001b.png (2048, 2048)
+IMAGE ntxr007.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr007.png (512, 1024)
+IMAGE ntxr007.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr007.png (512, 1024)
+IMAGE ntxr007.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr007.png (512, 1024)
+IMAGE ntxr008.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr008.png (512, 1024)
+IMAGE ntxr008.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr008.png (512, 1024)
+IMAGE ntxr008.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr008.png (512, 1024)
+IMAGE ntxr020b.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr020b.png (2048, 1024)
+IMAGE ntxr020b.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr020b.png (2048, 1024)
+IMAGE ntxr020b.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr020b.png (2048, 1024)
+IMAGE ntxr024.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr024.png (1024, 1024)
+IMAGE ntxr024.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr024.png (1024, 1024)
+IMAGE ntxr024.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr024.png (1024, 1024)
+IMAGE ntxr024.png.003 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr024.png (1024, 1024)
+IMAGE ntxr024.png.004 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr024.png (1024, 1024)
+IMAGE ntxr024.png.005 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr024.png (1024, 1024)
+IMAGE ntxr024.png.006 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr024.png (1024, 1024)
+IMAGE ntxr028.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr028.png (2048, 2048)
+IMAGE ntxr028.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr028.png (2048, 2048)
+IMAGE ntxr028.png.003 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr028.png (2048, 2048)
+IMAGE ntxr042.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr042.png (2048, 1024)
+IMAGE ntxr042.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr042.png (2048, 1024)
+IMAGE ntxr042.png.003 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr042.png (2048, 1024)
+IMAGE ntxr042.png.004 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr042.png (2048, 1024)
+IMAGE ntxr042.png.005 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr042.png (2048, 1024)
+IMAGE ntxr043.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr043.png (512, 512)
+IMAGE ntxr043.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr043.png (512, 512)
+IMAGE ntxr043.png.003 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr043.png (512, 512)
+IMAGE ntxr043.png.004 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr043.png (512, 512)
+IMAGE ntxr043.png.005 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr043.png (512, 512)
+IMAGE ntxr045.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr045.png (512, 512)
+IMAGE ntxr045.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr045.png (512, 512)
+IMAGE ntxr045.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr045.png (512, 512)
+IMAGE ntxr047.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr047.png (512, 512)
+IMAGE ntxr047.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr047.png (512, 512)
+IMAGE ntxr047.png.003 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr047.png (512, 512)
+IMAGE ntxr062.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr062.png (512, 512)
+IMAGE ntxr062.png.001 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr062.png (512, 512)
+IMAGE ntxr062.png.002 C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\ntxr062.png (512, 512)
+IMAGE water.png C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\moba\water.png (1024, 1024)
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,12 @@
+00:07.657  gpu.vulkan       | WARNING Installed driver for device [Intel(R) Iris(R) Xe Graphics] has known issues and will not be used. Updating driver might improve compatibility.
+00:07.657  gpu.vulkan       | WARNING Device [Microsoft Direct3D12 (Intel(R) Iris(R) Xe Graphics)] does not meet minimum requirements. Missing features are [dual source blending] 
+00:07.657  gpu.vulkan       | WARNING Device [Microsoft Direct3D12 (Microsoft Basic Render Driver)] does not meet minimum requirements. Missing features are [dual source blending] 
+00:07.672  gpu.vulkan       | ERROR No Vulkan device found that meets the minimum requirements. Updating GPU driver can improve compatibility.
+00:10.500  render           | Saved: 'C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\moba-top.png'
+00:10.703  render           | Saved: 'C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\moba-angle.png'
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+PREVIEW COMPLETE
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

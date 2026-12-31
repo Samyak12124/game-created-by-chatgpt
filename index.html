@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100f1b">
+  <title>Rift Arena — Anime Fighter</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="world.js"></script>
+  <script defer src="models3d.js"></script>
+  <script defer src="moba3d.js"></script>
+  <script defer src="realm3d.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <div class="brand" aria-label="Rift Arena">
+        <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true"><path fill="#ff7954" d="M22 1 4 23h13l-3 18 24-27H25l5-13z"/><path fill="#ffbc83" d="m22 1-5 22h9l-12 18 24-27H25l5-13z"/></svg>
+        <span>RIFT <b>ARENA</b></span>
+      </div>
+      <nav class="modes" aria-label="Game mode">
+        <button class="mode active" data-mode="explore" aria-pressed="true">Explore</button>
+        <button class="mode" data-mode="versus" aria-pressed="false">Versus</button>
+        <button class="mode" data-mode="training" aria-pressed="false">Training</button>
+      </nav>
+      <button id="sound" class="sound" aria-pressed="false" title="Toggle sound">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="sound-waves" d="M16 9c2 2 2 4 0 6m3-9c4 4 4 10 0 14"/><path class="sound-off" d="m16 9 5 6m0-6-5 6"/></svg>
+        <span id="sound-label">Sound off</span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="intro">
+      <div><div class="eyebrow"><span class="line"></span> CROSSOVER FIGHTING GAME</div><h1 id="page-title">Explore the realm<span>.</span></h1></div>
+      <div class="edition"><span class="edition-dot"></span> ARCADE EDITION</div>
+    </section>
+    <section class="arena-shell" aria-label="Fighting arena">
+      <div class="stage" id="stage">
+        <canvas id="arena" aria-label="Animated fighting arena"></canvas>
+        <div class="world-top hidden" id="world-top"><span class="stage-badge"><i></i> WORLD EXPLORATION</span><span id="world-region"></span></div>
+        <div class="world-hint hidden" id="world-hint"></div>
+        <div id="world-dialog" class="world-map-overlay hidden"><div class="map-card notice-card"><div class="eyebrow">MAPLE VILLAGE</div><h2>Village noticeboard</h2><p>Follow the trails to the Silver River and cross at a wooden bridge. Three arenas lie across the realm. Walk onto an arena and press E to challenge your selected opponent.</p><button class="primary" id="close-dialog">Continue exploring</button></div></div>
+        <div class="world-map-overlay hidden" id="world-map-overlay"><div class="map-card"><div class="map-heading"><div><div class="eyebrow">RIFT REALM</div><h2>World map</h2></div><button class="secondary" id="close-map">Close</button></div><canvas id="world-map-canvas" width="760" height="450" aria-label="Map of village, river, mountains and arenas"></canvas><div class="map-legend">● You <span>◆ Arena</span> <span>■ Village</span> <span>≈ River</span></div></div></div>
+        <div class="stage-top" id="preview-top"><span class="stage-badge"><i></i> MATCH PREVIEW</span><span class="stage-index" id="stage-index">ARENA 01</span></div>
+        <div class="versus-mark" id="vs-mark" aria-hidden="true">VS</div>
+        <div class="preview-labels" id="preview-labels">
+          <div class="fighter-label left"><small>PLAYER 01</small><strong id="preview-p1">Goku</strong></div>
+          <div class="fighter-label right"><small>OPPONENT</small><strong id="preview-p2">Itachi</strong></div>
+        </div>
+        <div id="hud" class="hud hidden">
+          <div class="hud-fighter"><div class="hud-name"><span id="hud-p1">Goku</span><small>P1</small></div><div class="health"><i id="hp1"></i></div><div class="energy"><i id="en1"></i></div></div>
+          <div class="clock"><small id="round-label">ROUND 1</small><strong id="timer">60</strong><span id="score" class="score" aria-label="Round score">0 – 0</span></div>
+          <div class="hud-fighter enemy"><div class="hud-name"><span id="hud-p2">Itachi</span><small id="opponent-tag">CPU</small></div><div class="health"><i id="hp2"></i></div><div class="energy"><i id="en2"></i></div></div>
+        </div>
+        <div id="overlay" class="overlay hidden" role="status"><div class="overlay-card"><div class="eyebrow" id="overlay-kicker">MATCH PAUSED</div><h2 id="overlay-title">Paused</h2><p id="overlay-text"></p><div class="overlay-actions"><button class="primary" id="overlay-main">Resume</button><button class="secondary" id="overlay-exit">Character select</button></div></div></div>
+        <button id="pause" class="pause hidden" aria-label="Pause game">Ⅱ</button>
+      </div>
+      <div class="world-bar hidden" id="world-bar">
+        <div class="arena-meta"><div class="arena-icon" aria-hidden="true">⌖</div><div><small>YOUR LOCATION</small><strong id="world-location">Maple Village</strong></div></div>
+        <div class="world-actions"><button class="secondary" id="open-map">World map <kbd>M</kbd></button><button class="primary" id="world-action" disabled>Interact <kbd>E</kbd></button></div>
+      </div>
+      <div class="arena-bar" id="arena-bar">
+        <div class="arena-meta"><div class="arena-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 23 8-12 5 7 5-9 8 14zM5 26h22"/><circle cx="9" cy="7" r="2.5"/></svg></div><div><small>SELECTED ARENA</small><strong id="arena-name">Sunfall Ridge</strong></div><button id="change-arena" class="text-button" title="Cycle arena">Change <span>↻</span></button></div>
+        <button class="primary start" id="start"><span id="start-label">Start fight</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+      </div>
+    </section>
+    <section class="touch-controls hidden" id="world-touch" aria-label="World movement controls">
+      <div class="touch-group"><button data-world-key="KeyA" aria-label="Move left">←</button><button data-world-key="KeyW" aria-label="Move forward">↑</button><button data-world-key="KeyS" aria-label="Move backward">↓</button><button data-world-key="KeyD" aria-label="Move right">→</button></div>
+      <div class="touch-group"><button data-world-key="KeyQ" aria-label="Rotate camera left">Cam ↶</button><button data-world-key="KeyR" aria-label="Rotate camera right">Cam ↷</button></div>
+      <div class="touch-group"><button id="touch-interact">Interact</button><button id="touch-map">Map</button></div>
+    </section>
+    <section class="touch-controls hidden" id="touch-controls" aria-label="Touch controls">
+      <div class="touch-group"><button data-key="KeyA">←</button><button data-key="KeyD">→</button><button data-key="KeyW">Jump</button></div>
+      <div class="touch-group"><button data-key="ShiftLeft">Guard</button><button data-key="KeyJ">Strike</button><button data-key="KeyK">Kick</button><button data-key="KeyL">Special</button></div>
+    </section>
+    <section class="roster-section" id="roster-section">
+      <div class="section-head">
+        <div><div class="eyebrow"><span class="line"></span> FIGHTER SELECT</div><h2 id="select-title">Choose your explorer</h2></div>
+        <div class="select-side hidden" id="select-side" aria-label="Choose which fighter to select"><button class="side active" data-side="p1" aria-pressed="true">Player 1</button><button class="side" data-side="p2" aria-pressed="false">Opponent</button></div>
+      </div>
+      <div id="roster" class="roster"></div>
+    </section>
+    <section class="controls">
+      <div class="controls-title"><span class="key-icon">⌘</span><div><strong>Controls</strong><small>Keyboard</small></div></div>
+      <div class="key-list world-keys" id="world-keys"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Explore</span><span><kbd>Q</kbd><kbd>R</kbd> Rotate</span><span>Drag to look</span><span><kbd>E</kbd> Interact</span><span><kbd>M</kbd> Map</span></div>
+      <div class="key-list hidden" id="fight-keys">
+        <span><kbd>A</kbd><kbd>D</kbd> Move</span><span><kbd>W</kbd> Jump</span><span><kbd>J</kbd> Strike</span><span><kbd>K</kbd> Kick</span><span title="Costs 35 energy"><kbd>L</kbd> Special</span><span><kbd>Shift</kbd> Guard</span><span><kbd>Esc</kbd> Pause</span>
+      </div>
+    </section>
+    <p class="game-note" id="fight-note">First to two rounds wins. Specials cost 35 energy. Hold Shift to guard.</p>
+    <footer>RIFT ARENA <span>·</span> Local adventure</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+EXPORT goku
+C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\export_models3d.py:26: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not mat or not mat.use_nodes or not mat.node_tree:
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+EXPORTED goku 14 parts
+EXPORT gojo
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+01:21:37 | INFO: Data are loaded, start creating Blender stuff
+01:21:37 | INFO: Blender create Mesh node Mesh_0027_rip_mat0_0_mat0_0
+01:21:37 | INFO: glTF import finished in 0.50s
+EXPORTED gojo 4 parts
+EXPORT naruto
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+EXPORTED naruto 3 parts
+EXPORT itachi
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+EXPORTED itachi 4 parts
+EXPORT pain
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+EXPORTED pain 5 parts
+EXPORT jiraiya
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+EXPORTED jiraiya 2 parts
+EXPORT inosuke
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+EXPORTED inosuke 3 parts
+EXPORT vegeta
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+01:21:54 | INFO: Data are loaded, start creating Blender stuff
+01:21:54 | INFO: Blender create Mesh node material
+01:21:59 | INFO: glTF import finished in 5.64s
+EXPORTED vegeta 1 parts
+EXPORT madara
+00:51.875  io.obj           | WARNING Material illum value '0' is not supported by the Principled BSDF shader.
+00:51.875  io.obj           | WARNING Cannot load image file: 'C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\madara\F:\IDM\DOWN\blender-2.79b-windows64\blender-2.79b-windows64\blendfiles\Characters\Character_2\_Madara_texture_main_mAIN.png'
+00:51.875  io.obj           | WARNING Cannot load image file: 'F:\IDM\DOWN\blender-2.79b-windows64\blender-2.79b-windows64\blendfiles\Characters\Character_2\_Madara_texture_main_mAIN.png'
+00:51.875  io.obj           | WARNING Cannot load image file: 'F:\IDM\DOWN\blender-2.79b-windows64\blender-2.79b-windows64\blendfiles\Characters\Character 2\ Madara texture main mAIN.png'
+00:51.907  io.obj           | WARNING Material illum value '0' is not supported by the Principled BSDF shader.
+00:51.907  io.obj           | WARNING Cannot load image file: 'C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\madara\F:\\IDM\\DOWN\\blender-2.79b-windows64\\blender-2.79b-windows64\\blendfiles\\Characters\\Character_2\\_Madara_texture_main_mAIN.png'
+00:51.907  io.obj           | WARNING Cannot load image file: 'F:\\IDM\\DOWN\\blender-2.79b-windows64\\blender-2.79b-windows64\\blendfiles\\Characters\\Character_2\\_Madara_texture_main_mAIN.png'
+00:51.907  io.obj           | WARNING Cannot load image file: 'F:\\IDM\\DOWN\\blender-2.79b-windows64\\blender-2.79b-windows64\\blendfiles\\Characters\\Character 2\\ Madara texture main mAIN.png'
+00:51.907  io.obj           | WARNING Material illum value '0' is not supported by the Principled BSDF shader.
+00:51.907  io.obj           | WARNING Cannot load image file: 'C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\madara\F:\IDM\DOWN\blender-2.79b-windows64\blender-2.79b-windows64\blendfiles\Characters\Character_2\Sharingan_texture.jpg'
+00:51.907  io.obj           | WARNING Cannot load image file: 'F:\IDM\DOWN\blender-2.79b-windows64\blender-2.79b-windows64\blendfiles\Characters\Character_2\Sharingan_texture.jpg'
+00:51.907  io.obj           | WARNING Cannot load image file: 'F:\IDM\DOWN\blender-2.79b-windows64\blender-2.79b-windows64\blendfiles\Characters\Character 2\Sharingan texture.jpg'
+00:51.907  io.obj           | WARNING Material illum value '0' is not supported by the Principled BSDF shader.
+00:51.907  io.obj           | WARNING Cannot load image file: 'C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\source_assets\madara\F:\\IDM\\DOWN\\blender-2.79b-windows64\\blender-2.79b-windows64\\blendfiles\\Characters\\Character_2\\Sharingan_texture.jpg'
+00:51.907  io.obj           | WARNING Cannot load image file: 'F:\\IDM\\DOWN\\blender-2.79b-windows64\\blender-2.79b-windows64\\blendfiles\\Characters\\Character_2\\Sharingan_texture.jpg'
+00:51.907  io.obj           | WARNING Cannot load image file: 'F:\\IDM\\DOWN\\blender-2.79b-windows64\\blender-2.79b-windows64\\blendfiles\\Characters\\Character 2\\Sharingan texture.jpg'
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+EXPORTED madara 5 parts
+WROTE C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\models3d.js 5071489
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+OBJ import of 'mesh.obj' took 364.63 ms
+OBJ import of 'Naruto.obj' took 46.88 ms
+OBJ import of 'Madara_Uchiha.obj' took 67.53 ms
+
+Blender quit

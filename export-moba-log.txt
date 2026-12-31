@@ -1,0 +1,8 @@
+C:\Users\gxinf\Downloads\INFERNOjod\anime-fight\export_moba3d.py:25: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not mat or not mat.use_nodes:
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\gxinf\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+MOBA EXPORTED 23 parts 13414306 bytes
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
